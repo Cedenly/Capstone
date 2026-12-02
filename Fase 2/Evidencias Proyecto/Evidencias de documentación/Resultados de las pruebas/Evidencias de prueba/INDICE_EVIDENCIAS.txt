@@ -14,6 +14,27 @@ COMPROBACIONES DE NOVIEMBRE
 
 18 de noviembre de 2026. «2026-11-18 Cliente y pagos/Resultados_del_18_de_noviembre.txt» reúne las pruebas locales con un proveedor simulado y la compra observada en Chrome en el entorno de prueba de Stripe.
 
+LECTURA DE LAS EVIDENCIAS PARA LA DEFENSA DE FASE 3
+
+Las siguientes referencias se abren desde esta carpeta. El resultado y la fecha de cada prueba son los de su registro de ejecución.
+
+Sesión y navegación (IF-02)
+En IF_sesion_D2_20261029/Registro_sesion_D2.json, el apartado ejecuciones identifica IF-02-E03-20261029. Al cerrar la sesión, la aplicación llevó a /login. Al pulsar Atrás, se mantuvo /login sin los datos del plan. Al abrir /plan directamente, la aplicación redirigió a /login. El registro describe las tres acciones, sin precisar una hora individual. Los archivos IF02_D2_05_cierre_completado.jpg, IF02_D2_06_atras_sin_sesion.jpg e IF02_D2_07_url_directa_protegida.jpg de esa carpeta tienen el mismo contenido. La imagen ilustra una sola pantalla final. Para acreditar visualmente cada transición por separado haría falta otra captura o un nuevo registro de esa transición.
+
+Materias sin preguntas (EX-09, EX-10 y PG-05)
+• Matemática M2, 28/10. La hoja Ejecuciones, fila 25, de ../Adjuntos/Resultados_de_datos_y_permisos.xlsx registra la selección de solo M2 (E-20261028-EX-09). Datos y permisos/Evidencias/31-todas-solo-M2-seleccionado.png muestra la preferencia. El informe Datos y permisos/Informe_de_pruebas_Fase2.pdf, p. 5, relaciona las capturas 31–32 con el mensaje de falta de preguntas tras volver a práctica.
+• Historia, 28/10. La fila 26 de esa misma hoja registra la selección de solo Historia y el mismo mensaje (E-20261028-EX-10). La p. 5 del informe vincula ese resultado con la captura 34. Los archivos 32-todas-M2-sin-preguntas.png y 34-todas-Historia-sin-preguntas.png son idénticos. Para Historia, el respaldo de ese recorrido es el registro escrito; la captura 34 por sí sola no identifica la materia.
+• PG05_E01_20261029. La hoja Evidencias de ../Adjuntos/Casos_y_resultados_de_pagos.xlsx identifica la preferencia de M2 en la fila 110 (R29-041, Evidencias/PG05_E01_07_m2_preferencia_reconsultada.jpg) y la de Historia en la fila 116 (R29-047, Evidencias/PG05_E01_13_historia_seleccion.jpg). Las imágenes finales consignadas en las filas 111 y 117 (PG05_E01_08_m2_segunda_consulta.jpg y PG05_E01_14_historia_estado.jpg) son idénticas. Los registros de selección permiten distinguir las materias; la imagen final acredita un único estado visual compartido. El resultado deja pendiente comprobar respuestas al disponer de preguntas utilizables en cada materia.
+
+Cancelación y aviso de Stripe (30/10)
+En Webhook_cancelacion_20261030/ se puede abrir Evidencia_de_cancelación.docx para leer el relato y Revision_webhook_cancelacion_20261030.json para consultar la transcripción del evento, el acuse y los límites. El arreglo sources identifica cada una de las 14 capturas originales por nombre, identificador de origen, tamaño y SHA-256. El paquete académico no contiene imágenes con esas huellas. Las 14 referencias corresponden a distintas vistas de un mismo evento. Confirmacion_firestore_cancelacion_20261030.json recoge la comprobación posterior del estado persistido. Comprobación del 28/11/2026. Se localizaron los 14 PNG en el archivo privado del equipo y se compararon sus bytes con este registro. Los 14 coincidieron en nombre, tamaño y SHA-256 (2.022.257 bytes en total). Para cotejar una vista concreta, consultar su nombre en sources. La copia académica conserva la transcripción y la referencia a los originales.
+
+Cobertura del banco de preguntas de Lectura
+La revisión de sintaxis de la carpeta ../../../Evidencias de sistema/Aplicación/REV4/modulo/datos-paes/PAES Chile Verbal/ encontró dos archivos recibidos que no se pudieron interpretar como JSON:
+• preguntas paes chile verbal 1.json — línea 108, columna 96.
+• preguntas PAES chile verbal 9.json — línea 98, columna 116.
+En ambos casos se esperaba una coma. El resto de los JSON de esa carpeta se pudo interpretar. Estos dos archivos quedan fuera de cualquier recuento basado en la lectura correcta de ese banco. Habilitarlos requeriría una copia corregida acordada con el responsable y una nueva validación; la revisión académica conserva los archivos de origen.
+
 REGISTROS HISTÓRICOS DE EJECUCIÓN
 
 Ejecución Pagos — 28-10-2026
